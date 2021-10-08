@@ -29,12 +29,12 @@ Caso de teste | Entrada | Saída esperada
 7 | one.ISBN = two.ISBN = "0-123456-47-9" | true
 8 | one.ISBN = "0-123456-47-9", two.ISBN = "" | false
 9 | two.ISBN = one.ISBN = "0-123456-47-9" | true
-10 | one.type = Article, two.type = InBook | False
-11 | one.type = two.type = Article | True
-12 | one.EDITION = "1", two.EDITION = 2 | False
-13 | one.EDITION = two.EDITION = 1 | True
-14 | one.CHAPTER = "Capítulo três – Vai que dá", two.CHAPTER = "Capítulo cinco – Não deu" | False
-15 | one.PAGES = "35-42", two.CHAPTER = "72-90" | False
-16 | one.type = "", two.type = Book | False
-17 | one.type = Article, one.YEAR = "2019", one.TITLE = "Ta tudo bem", one.JOURNAL = "O impopular", two.type = Book, two.TITLE = "O famoso Java", two.AUTHOR = "Leles, Alvaro", two.PUBLISHER = "Arvorenda", two.DATE = "2019", two.EDITION = "2" | False
-18 | one.type = Article, one.YEAR = "2019", one.TITLE = "Ta tudo bem", one.JOURNAL = "O impopular", two.type = Article, two.TITLE = "Ta tudo bem", two.JOURNAL = "O impopular" | True
+10 | one.type = Article, two.type = InBook | false
+11 | one.type = two.type = Article | true
+12 | one.EDITION = "1", two.EDITION = 2 | false
+13 | one.EDITION = two.EDITION = 1 | true
+14 | one.CHAPTER = "Capítulo três – Vai que dá", two.CHAPTER = "Capítulo cinco – Não deu" | false
+15 | one.PAGES = "35-42", two.CHAPTER = "72-90" | false
+16 | one.type = "", two.type = Book | false
+17 | one.type = Article, one.YEAR = "2019", one.TITLE = "Ta tudo bem", one.JOURNAL = "O impopular", two.type = Book, two.TITLE = "O famoso Java", two.AUTHOR = "Leles, Alvaro", two.PUBLISHER = "Arvorenda", two.DATE = "2019", two.EDITION = "2" | false
+18 | one.type = Article, one.YEAR = "2019", one.TITLE = "Ta tudo bem", one.JOURNAL = "O impopular", two.type = Article, two.TITLE = "Ta tudo bem", two.JOURNAL = "O impopular" | true
